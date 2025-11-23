@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  spark:
+    image: jupyter/pyspark-notebook
+    container_name: spark_container
+    volumes:
+      - .:/home/jovyan/work
+    ports:
+      - "8888:8888"
